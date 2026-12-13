@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=180&section=header&text=Gabriel%20Bizerra&fontSize=42&fontColor=ffffff&desc=Software%20Engineering%20Student%20%C2%B7%20Full-Stack%20%26%20Systems&descAlignY=72&descSize=16" alt="Gabriel Bizerra" />
+  <img src="./assets/header.svg" width="100%" alt="Gabriel Bizerra" />
 </p>
 
 <p align="center">
@@ -68,5 +68,5 @@ Software Engineering student at **IDP** (Brasília, Brazil). I like understandin
 - Going deeper into **backend architecture, security and testing**
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,100:0d1117&height=100&section=footer" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="footer" />
 </p>
